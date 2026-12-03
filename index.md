@@ -4,13 +4,19 @@ title: Bisco privacy policy
 
 # Bisco privacy policy
 
-Last updated: 23 October 2026
+Last updated: 3 December 2026
 
-Bisco helps you pick where to eat and keep the places you like. We built it so your list is yours. We run no server, and nothing you do in Bisco reaches us.
+Bisco helps you pick where to eat and keep the places you like. We built it so your list is yours. You need no account. Without one, nothing you do in Bisco reaches us. With one, we keep your places for you, and nothing more.
 
 ## What stays on your phone
 
-Your places, your faces, your tags, your notes and your photos stay on your phone. They are in your phone's backup, like any app's data. We can't see them.
+Signed out, your places, your faces, your tags and your notes stay on your phone. Your photos always do. They are in your phone's backup, like any app's data. We can't see them.
+
+## Your account
+
+Signing in is up to you. Sign in with Apple or Google, and Bisco keeps your places in your account, so they come back on a new phone and on getbisco.com. Your account holds your name and email as Apple or Google gives them, and your places: their names, your faces, tags and notes.
+
+Your account is kept by Google Firebase, in Stockholm, Sweden, with a daily backup. Only you reach it from the app, and we never look unless you ask us to. We never keep Google's pictures, stars or words in it.
 
 ## Where you are
 
@@ -38,11 +44,11 @@ Bisco writes a short log of what you tap, 1 file a day. It stays on your phone f
 
 ## No tracking, no ads
 
-Bisco has no ads, no analytics service and no tracking. We don't sell or share any data, because we hold none.
+Bisco has no ads, no analytics service and no tracking. We don't sell or share any data.
 
 ## Deleting your data
 
-There's no account. Delete the app to delete everything on your phone. Delete the Bisco folder in iCloud Drive to delete the usage log.
+Signed in, Delete account on You deletes your account and every place in it at once. Signed in with Apple, it also ends Bisco's access to your Apple ID. Delete the app to delete everything on your phone. Delete the Bisco folder in iCloud Drive to delete the usage log.
 
 ## Children
 
