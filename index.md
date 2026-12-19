@@ -4,7 +4,7 @@ title: Bisco privacy policy
 
 # Bisco privacy policy
 
-Last updated: 3 December 2026
+Last updated: 19 December 2026
 
 Bisco helps you pick where to eat and keep the places you like. We built it so your list is yours. You need no account. Without one, nothing you do in Bisco reaches us. With one, we keep your places for you, and nothing more.
 
@@ -41,6 +41,14 @@ You can take Bisco's access away at any time at [myaccount.google.com/permission
 ## The usage log
 
 Bisco writes a short log of what you tap, 1 file a day. It stays on your phone for 60 days and is copied to a folder called Bisco in your own iCloud Drive. Only you can open it. Nobody receives it unless you send it.
+
+## Assistants
+
+You can connect Bisco to an assistant, such as Claude, ChatGPT or Muse. You add Bisco in the assistant, sign in with Google and tap Allow. The assistant can then read your Want to try and Liked lists, search them and save places to Want to try. It can't change or delete anything.
+
+We receive only what the assistant asks of your lists, never your conversation with it. What the assistant does with your places is covered by its own privacy policy. We keep the assistant's name and a fingerprint of its sign-in, never the sign-in itself. Its access ends when you remove Bisco in the assistant, and on its own after 90 days without use.
+
+When an assistant saves a place by name, the name and city go to OpenStreetMap to put it on the map, and to Google Places to match it. Each night, a place in your account saved without its address or area has its position sent to OpenStreetMap to find them. OpenStreetMap's privacy policy covers those requests: [osmfoundation.org/wiki/Privacy_Policy](https://osmfoundation.org/wiki/Privacy_Policy).
 
 ## No tracking, no ads
 
