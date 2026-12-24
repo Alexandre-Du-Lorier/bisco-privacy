@@ -4,7 +4,7 @@ title: Bisco privacy policy
 
 # Bisco privacy policy
 
-Last updated: 19 December 2026
+Last updated: 24 December 2026
 
 Bisco helps you pick where to eat and keep the places you like. We built it so your list is yours. You need no account. Without one, nothing you do in Bisco reaches us. With one, we keep your places for you, and nothing more.
 
@@ -25,6 +25,8 @@ With your yes, Bisco uses where you are while you use it, to find places open ne
 To find places around you, Bisco asks Google Places with your position rounded to about 1 km, and to about 100 m for the nearest places. Google answers with places, their stars, words and pictures. Google's privacy policy covers what Google does with a request: [policies.google.com/privacy](https://policies.google.com/privacy).
 
 Apple's maps find places by name, the minutes to a place and the picture of its door. Apple's privacy policy covers those: [apple.com/legal/privacy](https://apple.com/legal/privacy).
+
+When neither your places nor Apple's maps know what you type, Bisco asks Google Places, with your position.
 
 ## Your photos
 
