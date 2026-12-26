@@ -4,7 +4,7 @@ title: Bisco privacy policy
 
 # Bisco privacy policy
 
-Last updated: 24 December 2026
+Last updated: 26 December 2026
 
 Bisco helps you pick where to eat and keep the places you like. We built it so your list is yours. You need no account. Without one, nothing you do in Bisco reaches us. With one, we keep your places for you, and nothing more.
 
@@ -24,9 +24,11 @@ With your yes, Bisco uses where you are while you use it, to find places open ne
 
 To find places around you, Bisco asks Google Places with your position rounded to about 1 km, and to about 100 m for the nearest places. Google answers with places, their stars, words and pictures. Google's privacy policy covers what Google does with a request: [policies.google.com/privacy](https://policies.google.com/privacy).
 
-Apple's maps find places by name, the minutes to a place and the picture of its door. Apple's privacy policy covers those: [apple.com/legal/privacy](https://apple.com/legal/privacy).
+On an iPhone, Apple's maps find places by name, the minutes to a place and the picture of its door. Apple's privacy policy covers those: [apple.com/legal/privacy](https://apple.com/legal/privacy).
 
-When neither your places nor Apple's maps know what you type, Bisco asks Google Places, with your position.
+On an Android phone, the phone's own address lookup, most often Google's, finds towns and streets from what you type and from where a place is. The map you put a place on is Google's. When a place has no picture, its position goes to Google Street View, which shows the street in front of it.
+
+When neither your places nor the phone's maps know what you type, Bisco asks Google Places, with your position.
 
 ## Your photos
 
@@ -40,9 +42,13 @@ Bisco's use and transfer of information received from Google APIs will adhere to
 
 You can take Bisco's access away at any time at [myaccount.google.com/permissions](https://myaccount.google.com/permissions).
 
+## Posts from Instagram and TikTok
+
+When you share or paste a post, your phone opens its public page once to read the places it names. Instagram or TikTok sees that visit like any other. The names go to Google Places to find the places. Signed in, a place you save keeps the post's link in your account.
+
 ## The usage log
 
-Bisco writes a short log of what you tap, 1 file a day. It stays on your phone for 60 days and is copied to a folder called Bisco in your own iCloud Drive. Only you can open it. Nobody receives it unless you send it.
+On an iPhone, Bisco writes a short log of what you tap, 1 file a day. It stays on your phone for 60 days and is copied to a folder called Bisco in your own iCloud Drive. Only you can open it. Nobody receives it unless you send it. On an Android phone there is no log.
 
 ## Assistants
 
@@ -54,11 +60,17 @@ When an assistant saves a place by name, the name and city go to OpenStreetMap t
 
 ## No tracking, no ads
 
-Bisco has no ads, no analytics service and no tracking. We don't sell or share any data.
+Bisco has no ads and does not track you, and we run no analytics. We never sell your data.
+
+On an Android phone, Google's map collects some data of its own: the phone's model and system version, how the map is moved, its crashes, and an id it makes for itself. We never see it.
+
+Your data goes only to the services named on this page, for what this page says: Google to find places, Firebase to keep your account, OpenStreetMap to find addresses, Apple's maps on an iPhone, Instagram or TikTok when you give Bisco a post, and an assistant when you connect one.
 
 ## Deleting your data
 
 Signed in, Delete account on You deletes your account and every place in it at once. Signed in with Apple, it also ends Bisco's access to your Apple ID. Delete the app to delete everything on your phone. Delete the Bisco folder in iCloud Drive to delete the usage log.
+
+Our daily backups keep a copy of a deleted account for up to 98 days, then it is gone. If you no longer have the app, [getbisco.com/delete-account](https://getbisco.com/delete-account) says how to delete your account.
 
 ## Children
 
@@ -70,4 +82,4 @@ If Bisco starts to handle data in a new way, this page says so first, with a new
 
 ## Contact
 
-Bisco is made by Alexandre Du Lorier, Stockholm, Sweden. Write to [adulorier@gmail.com](mailto:adulorier@gmail.com) with any question about your data. Under the GDPR you can ask what we hold, and complain to the Swedish authority, IMY.
+Bisco is made by Alexandre Du Lorier, Stockholm, Sweden. Write to [getbisco@gmail.com](mailto:getbisco@gmail.com) with any question about your data. Under the GDPR you can ask what we hold, and complain to the Swedish authority, IMY.
